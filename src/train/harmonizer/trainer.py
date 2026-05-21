@@ -197,7 +197,6 @@ class HarmonizerTrainer(torchtask.trainer_template.TaskTrainer):
                     func.split_tensor_tuple(gt, 0, 1, reduce_dim=True))
 
             timer = time.time()
-
         metrics_info = {'IH': ''}
         for key in sorted(list(self.meters.keys())):
             if self.task_func.METRIC_STR in key:
